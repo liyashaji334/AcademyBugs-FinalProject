@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="28" passed="28" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-04T15:28:04 IST" name="CrossBrowserSuite" finished-at="2025-11-04T15:34:14 IST" duration-ms="369905">
+    <groups>
+    </groups>
+    <test started-at="2025-11-04T15:28:04 IST" name="ChromeTest" finished-at="2025-11-04T15:31:25 IST" duration-ms="200951">
+      <class name="academybugs.com.UserLoginToPaymentTest">
+        <test-method is-config="true" signature="setUpBrowser(java.lang.String)[pri:0, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:28:04 IST" name="setUpBrowser" finished-at="2025-11-04T15:28:20 IST" duration-ms="15942" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpBrowser -->
+        <test-method signature="validNewUserRegistration()[pri:1, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:28:20 IST" name="validNewUserRegistration" finished-at="2025-11-04T15:28:32 IST" duration-ms="12608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validNewUserRegistration -->
+        <test-method signature="registeredUserChangePasswordAndEditEmail()[pri:2, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:28:32 IST" name="registeredUserChangePasswordAndEditEmail" finished-at="2025-11-04T15:28:55 IST" duration-ms="23175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registeredUserChangePasswordAndEditEmail -->
+        <test-method signature="userLoginWithInvalidCredentials()[pri:4, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:28:55 IST" name="userLoginWithInvalidCredentials" finished-at="2025-11-04T15:29:17 IST" duration-ms="21326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLoginWithInvalidCredentials -->
+        <test-method signature="forgotPassword()[pri:5, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:29:17 IST" name="forgotPassword" finished-at="2025-11-04T15:29:22 IST" duration-ms="4876" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- forgotPassword -->
+        <test-method signature="userLoginWithValidCredentials()[pri:6, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:29:22 IST" name="userLoginWithValidCredentials" finished-at="2025-11-04T15:29:32 IST" duration-ms="9977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLoginWithValidCredentials -->
+        <test-method signature="addProductToCartFromProductTile()[pri:7, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:29:32 IST" name="addProductToCartFromProductTile" finished-at="2025-11-04T15:29:41 IST" duration-ms="9127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartFromProductTile -->
+        <test-method signature="sortProductFromProductListPage()[pri:8, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:29:41 IST" name="sortProductFromProductListPage" finished-at="2025-11-04T15:29:48 IST" duration-ms="7204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortProductFromProductListPage -->
+        <test-method signature="addProductToCartFromStorePage()[pri:9, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:29:48 IST" name="addProductToCartFromStorePage" finished-at="2025-11-04T15:29:57 IST" duration-ms="8981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartFromStorePage -->
+        <test-method signature="searchForItemWithVarientsAndAddToCart()[pri:10, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:29:57 IST" name="searchForItemWithVarientsAndAddToCart" finished-at="2025-11-04T15:30:29 IST" duration-ms="31680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchForItemWithVarientsAndAddToCart -->
+        <test-method signature="updateProductQuantityFromCart()[pri:11, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:30:29 IST" name="updateProductQuantityFromCart" finished-at="2025-11-04T15:30:35 IST" duration-ms="6556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProductQuantityFromCart -->
+        <test-method signature="deleteAndListDownProductsInCart()[pri:12, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:30:35 IST" name="deleteAndListDownProductsInCart" finished-at="2025-11-04T15:30:46 IST" duration-ms="10784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAndListDownProductsInCart -->
+        <test-method signature="checkoutProductsFromCart()[pri:13, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:30:46 IST" name="checkoutProductsFromCart" finished-at="2025-11-04T15:31:06 IST" duration-ms="19479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutProductsFromCart -->
+        <test-method signature="submitPaymentandViewOrderHistory()[pri:14, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:31:06 IST" name="submitPaymentandViewOrderHistory" finished-at="2025-11-04T15:31:16 IST" duration-ms="10498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitPaymentandViewOrderHistory -->
+        <test-method signature="userLogout()[pri:15, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:31:16 IST" name="userLogout" finished-at="2025-11-04T15:31:23 IST" duration-ms="7100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLogout -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:academybugs.com.UserLoginToPaymentTest@77888435]" started-at="2025-11-04T15:31:23 IST" name="quitBrowser" finished-at="2025-11-04T15:31:25 IST" duration-ms="1471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- academybugs.com.UserLoginToPaymentTest -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2025-11-04T15:31:25 IST" name="EdgeTest" finished-at="2025-11-04T15:34:14 IST" duration-ms="168598">
+      <class name="academybugs.com.UserLoginToPaymentTest">
+        <test-method is-config="true" signature="setUpBrowser(java.lang.String)[pri:0, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:31:25 IST" name="setUpBrowser" finished-at="2025-11-04T15:31:38 IST" duration-ms="12841" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpBrowser -->
+        <test-method signature="validNewUserRegistration()[pri:1, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:31:38 IST" name="validNewUserRegistration" finished-at="2025-11-04T15:31:48 IST" duration-ms="9889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validNewUserRegistration -->
+        <test-method signature="registeredUserChangePasswordAndEditEmail()[pri:2, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:31:48 IST" name="registeredUserChangePasswordAndEditEmail" finished-at="2025-11-04T15:32:09 IST" duration-ms="21181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registeredUserChangePasswordAndEditEmail -->
+        <test-method signature="userLoginWithInvalidCredentials()[pri:4, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:32:09 IST" name="userLoginWithInvalidCredentials" finished-at="2025-11-04T15:32:30 IST" duration-ms="21275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLoginWithInvalidCredentials -->
+        <test-method signature="forgotPassword()[pri:5, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:32:30 IST" name="forgotPassword" finished-at="2025-11-04T15:32:34 IST" duration-ms="3398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- forgotPassword -->
+        <test-method signature="userLoginWithValidCredentials()[pri:6, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:32:34 IST" name="userLoginWithValidCredentials" finished-at="2025-11-04T15:32:41 IST" duration-ms="7072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLoginWithValidCredentials -->
+        <test-method signature="addProductToCartFromProductTile()[pri:7, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:32:41 IST" name="addProductToCartFromProductTile" finished-at="2025-11-04T15:32:45 IST" duration-ms="4488" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartFromProductTile -->
+        <test-method signature="sortProductFromProductListPage()[pri:8, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:32:45 IST" name="sortProductFromProductListPage" finished-at="2025-11-04T15:32:50 IST" duration-ms="4540" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sortProductFromProductListPage -->
+        <test-method signature="addProductToCartFromStorePage()[pri:9, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:32:50 IST" name="addProductToCartFromStorePage" finished-at="2025-11-04T15:32:56 IST" duration-ms="6240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartFromStorePage -->
+        <test-method signature="searchForItemWithVarientsAndAddToCart()[pri:10, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:32:56 IST" name="searchForItemWithVarientsAndAddToCart" finished-at="2025-11-04T15:33:25 IST" duration-ms="28708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchForItemWithVarientsAndAddToCart -->
+        <test-method signature="updateProductQuantityFromCart()[pri:11, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:33:25 IST" name="updateProductQuantityFromCart" finished-at="2025-11-04T15:33:33 IST" duration-ms="8122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProductQuantityFromCart -->
+        <test-method signature="deleteAndListDownProductsInCart()[pri:12, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:33:33 IST" name="deleteAndListDownProductsInCart" finished-at="2025-11-04T15:33:44 IST" duration-ms="11192" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteAndListDownProductsInCart -->
+        <test-method signature="checkoutProductsFromCart()[pri:13, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:33:44 IST" name="checkoutProductsFromCart" finished-at="2025-11-04T15:33:58 IST" duration-ms="13993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutProductsFromCart -->
+        <test-method signature="submitPaymentandViewOrderHistory()[pri:14, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:33:58 IST" name="submitPaymentandViewOrderHistory" finished-at="2025-11-04T15:34:08 IST" duration-ms="10410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitPaymentandViewOrderHistory -->
+        <test-method signature="userLogout()[pri:15, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:34:08 IST" name="userLogout" finished-at="2025-11-04T15:34:12 IST" duration-ms="3934" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLogout -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:academybugs.com.UserLoginToPaymentTest@1573f9fc]" started-at="2025-11-04T15:34:12 IST" name="quitBrowser" finished-at="2025-11-04T15:34:14 IST" duration-ms="1251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- academybugs.com.UserLoginToPaymentTest -->
+    </test> <!-- EdgeTest -->
+  </suite> <!-- CrossBrowserSuite -->
+</testng-results>
